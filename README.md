@@ -1,16 +1,20 @@
-## Hi there 👋
+# Muhammad Daud Khan
 
-<!--
-**daudkhan786/daudkhan786** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android & Python developer from Pakistan. I build real apps and voice AI systems.
 
-Here are some ideas to get you started:
+## What I build
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **TaskFox AI** — Android voice-cloning app (Kotlin, Jetpack Compose). 6,000+ voices, token system, check-in and referrals. Live at taskfoxai.pages.dev
+- **TaskFox** — Freelance gigs marketplace app and website (Cloudflare Workers + D1). Live at taskfoxpk.pages.dev
+- **OmniVoice voice server** — Python + ONNX voice-synthesis server (1.7 GB INT8 model), 6,301 voices, auto-emotion, LoRA fine-tuning and RTD distillation
+- **Daud Fast Internet VPN** — Android VPN app (WireGuard) with an AWS EC2 server in Sydney
+- **YouTube** — Mind Unlocked (@mind_unlocked_4u)
+
+## Stack
+
+Kotlin, Jetpack Compose, Python, ONNX Runtime, PyTorch, Cloudflare Workers, AWS, WireGuard, GitHub Actions
+
+## Contact
+
+- GitHub: github.com/daudkhan786
+- YouTube: youtube.com/@mind_unlocked_4u
